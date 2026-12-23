@@ -1,0 +1,17 @@
+{
+  "rank": "1.1",
+  "title": "Implement board and merge rules",
+  "context": "2048 needs a deterministic 4x4 board model with merge semantics.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Implement board movement and merge rules for all four directions.",
+    "expected_outcome": "A move compresses, merges equal tiles once, and reports score gain.",
+    "acceptance_criteria": [
+      "Movement in all directions and single-merge-per-tile rules are tested"
+    ]
+  },
+  "attempts": []
+}

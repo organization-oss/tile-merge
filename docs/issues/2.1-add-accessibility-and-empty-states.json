@@ -1,0 +1,19 @@
+{
+  "rank": "2.1",
+  "title": "Add accessibility and empty states",
+  "context": "The 2048 UI needs accessible labels and empty states.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add landmarks, labels, focus handling, and empty states.",
+    "expected_outcome": "The 2048 game passes a basic accessibility review.",
+    "acceptance_criteria": [
+      "Keyboard controls are documented",
+      "tiles and score have accessible labels",
+      "empty/restart states exist"
+    ]
+  },
+  "attempts": []
+}

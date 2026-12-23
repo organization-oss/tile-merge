@@ -1,0 +1,18 @@
+{
+  "rank": "1.3",
+  "title": "Add keyboard and touch input",
+  "context": "The game needs responsive local input.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Wire keyboard arrows/WASD and touch swipe handling.",
+    "expected_outcome": "A player can play using keyboard or touch gestures.",
+    "acceptance_criteria": [
+      "All directions map correctly",
+      "input does not require a server"
+    ]
+  },
+  "attempts": []
+}

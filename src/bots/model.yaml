@@ -1,0 +1,4 @@
+game: 2048
+contract: 1
+model: null
+baseline: solver

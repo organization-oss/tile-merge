@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "template": {
+    "version": 13
+  },
+  "name": "2048",
+  "kind": "game",
+  "workload": "game",
+  "visibility": "public",
+  "platforms": [
+    "github"
+  ],
+  "features": {
+    "ci": true,
+    "pages": false,
+    "release": true,
+    "observability": false
+  },
+  "limits": {
+    "repo_mb": 100,
+    "file_mb": 25,
+    "max_symlinks": 0
+  },
+  "ci": {
+    "dockerfile": "infra/docker/ci.dockerfile",
+    "script": "infra/scripts/ci.sh",
+    "timeout_minutes": 15,
+    "required_jobs": [
+      "ci"
+    ],
+    "primary": "github"
+  },
+  "pages": {
+    "enabled": false,
+    "output": "public",
+    "generator": "docs",
+    "publish": {
+      "github": false
+    }
+  },
+  "binaries": {
+    "allowed": [],
+    "allow_private_data": false
+  },
+  "versioning": {
+    "scheme": "semver",
+    "tag_prefix": "v",
+    "release_artifacts": false
+  },
+  "readme": {
+    "max_lines": 80
+  },
+  "files": {
+    "infra_max_file_mb": 1,
+    "rules": {
+      "": {
+        "allow_names": [
+          ".dockerignore",
+          ".gitattributes",
+          ".gitignore",
+          "AGENTS.md",
+          "Cargo.lock",
+          "Cargo.toml",
+          "README.md",
+          "VERSION"
+        ],
+        "allow_globs": []
+      },
+      "docs/": {
+        "allow_extensions": [
+          ".md"
+        ],
+        "allow_names": [
+          ".gitkeep"
+        ]
+      },
+      "src/": {
+        "allow_extensions": [
+          ".json",
+          ".py",
+          ".rs",
+          ".yaml",
+          ".yml"
+        ],
+        "allow_names": [
+          ".gitkeep"
+        ]
+      },
+      "infra/config/": {
+        "allow_extensions": [
+          ".json"
+        ]
+      },
+      "infra/scripts/": {
+        "allow_extensions": [
+          ".sh",
+          ".py"
+        ]
+      },
+      "infra/docker/": {
+        "allow_globs": [
+          "*.dockerfile"
+        ]
+      },
+      "docs/issues/": {
+        "allow_extensions": [
+          ".json",
+          ".md"
+        ],
+        "allow_names": []
+      },
+      ".github/": {
+        "allow_globs": [
+          "*"
+        ],
+        "allow_names": [
+          "CODEOWNERS"
+        ]
+      },
+      ".github/workflows/": {
+        "allow_extensions": [
+          ".yml",
+          ".yaml"
+        ]
+      },
+      "docs/runbooks/": {
+        "allow_extensions": [
+          ".md"
+        ]
+      }
+    },
+    "forbid": [
+      {
+        "regex": "(^|/)[^/]*\\.md$",
+        "reason": "Markdown is allowed only in docs/, .github/, README.md, and AGENTS.md",
+        "allow": [
+          "^README\\.md$",
+          "^AGENTS\\.md$",
+          "^docs/",
+          "^\\.github/"
+        ]
+      },
+      {
+        "regex": "^infra/data/",
+        "reason": "infra/data is retired; use src/data"
+      },
+      {
+        "regex": "^infra/.*\\.(pdf|png|jpg|jpeg|gif|webp|mp4|mp3|zip|gz|tar|7z)$",
+        "reason": "infra is repository management only"
+      },
+      {
+        "regex": "^\\.gitlab-ci\\.yml$",
+        "reason": "GitLab is not a source"
+      }
+    ]
+  },
+  "organization": "organization-oss",
+  "layer": 2,
+  "depends_on": [],
+  "consumers": [],
+  "data_classification": "public"
+}
