@@ -2,7 +2,7 @@
 
 ## Reporting
 
-Use GitHub private vulnerability reporting for `organization-oss/2048`.
+Use GitHub private vulnerability reporting for `organization-oss/tile-merge`.
 Do not open a public issue for a secret exposure.
 
 ## Rules

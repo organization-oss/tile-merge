@@ -1,14 +1,14 @@
 {
   "rank": "1.2",
   "title": "Add spawn and game-over detection",
-  "context": "2048 needs controlled tile spawning and win/loss states.",
+  "context": "tile-merge needs controlled tile spawning and win/loss states.",
   "limits": {
     "max_commits": 5,
     "max_file_changes": 4
   },
   "spec": {
     "summary": "Add deterministic spawn rules and game-over detection.",
-    "expected_outcome": "The engine detects win at 2048 and loss when no move remains.",
+    "expected_outcome": "The engine detects reach the 2048 tile and loss when no move remains.",
     "acceptance_criteria": [
       "Spawn behavior is seeded for tests",
       "game-over checks all directions"
