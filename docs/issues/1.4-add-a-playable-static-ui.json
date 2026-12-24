@@ -1,13 +1,13 @@
 {
   "rank": "1.4",
   "title": "Add a playable static UI",
-  "context": "The scaffold has no usable 2048 board UI.",
+  "context": "The scaffold has no usable tile-merge board UI.",
   "limits": {
     "max_commits": 5,
     "max_file_changes": 4
   },
   "spec": {
-    "summary": "Build a static play-and-forget 2048 UI.",
+    "summary": "Build a static play-and-forget tile-merge UI.",
     "expected_outcome": "A player can play a full game with score and restart controls.",
     "acceptance_criteria": [
       "Board, score, win/loss, and restart are visible",

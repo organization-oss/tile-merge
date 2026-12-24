@@ -1,4 +1,4 @@
-# Bot manifest — 2048
+# Bot manifest — Tile Merge
 
 Manifest for the game-solving bot.
 

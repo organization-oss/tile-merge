@@ -1,7 +1,7 @@
 {
   "rank": "1.1",
   "title": "Implement board and merge rules",
-  "context": "2048 needs a deterministic 4x4 board model with merge semantics.",
+  "context": "tile-merge needs a deterministic 4x4 board model with merge semantics.",
   "limits": {
     "max_commits": 5,
     "max_file_changes": 4

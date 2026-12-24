@@ -20,7 +20,7 @@ See `infra/config/bootstrap.json`.
 
 ```json
 {
-  "repository": "organization-oss/2048",
+  "repository": "organization-oss/tile-merge",
   "default_branch": "main",
   "required_approvals": 1,
   "squash_merge": true,
